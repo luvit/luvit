@@ -58,3 +58,8 @@ aren't in the lit central database yet.
 [Publishing Compiled Code]: https://github.com/luvit/lit/wiki/Publishing-Compiled-Code
 [lit]: https://github.com/luvit/lit/
 [luvi]: https://github.com/luvit/luvi/
+
+## See also
+
+[Lua Virtualizer](https://www.pelock.com/products/lua-virtualizer) — commercial Lua/Luau virtualizer with GUI, CLI, and API.
+
